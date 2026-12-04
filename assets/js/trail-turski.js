@@ -3,16 +3,10 @@
 
   var STOPS = [
     {
-      id: "11", x: 96, y: 406, label: "Piknik livada", major: true,
-      tag: "Poučna točka 11 · ulaz",
-      title: "Piknik livada i karta staze",
-      text: "<p>Ulaz u šumu i početak obilaska. Ovdje je piknik livada sa stolovima i klupama te reljefno-taktilna topografska karta „Tajne moslavačke šume“ na kojoj se vide trasa staze i raspored poučnih točaka.</p><p>Oko livade su drveni portali, putokazi i koševi za smeće. To je najbolje mjesto za dogovor o smjeru obilaska i kratki predah prije ili nakon šetnje.</p>"
-    },
-    {
       id: "1", x: 168, y: 378, label: "Glavni ulaz", major: true,
       tag: "Poučna točka 1 · glavni ulaz",
       title: "Čovjek, geologija i živi svijet",
-      text: "<p>Zapadni, glavni ulaz na stazu. Kroz drvene portale ulazi se u šumu, a tri infopanela uvode u tri glavne teme: čovjeka i prirodu, geologiju te floru i faunu.</p><p>Paneli su zamišljeni kao početak priče o tome kako su se kroz vrijeme mijenjali krajolik, stijene i život u šumi.</p>"
+      text: "<p>Zapadni, glavni ulaz na stazu i početak obilaska. Kroz drvene portale ulazi se u šumu, a tri infopanela uvode u tri glavne teme: čovjeka i prirodu, geologiju te floru i faunu.</p><p>Paneli su zamišljeni kao početak priče o tome kako su se kroz vrijeme mijenjali krajolik, stijene i život u šumi. Piknik zona (točka 11) nalazi se odmah uz ulaz.</p>"
     },
     {
       id: "2", x: 215, y: 345, label: "Turski stol",
@@ -67,6 +61,12 @@
       tag: "Poučna točka 10 · pogled",
       title: "Moslavačka gora",
       text: "<p>Završni panel vraća pogled na Moslavačku goru, čiji su jugoistočni obronci dom ove staze. Gora je izdanak kristalne podloge Panonskog bazena, a oko nje su sedimenti i ravnice.</p><p>S ovog dijela staze krajolik se čita u slojevima: šuma, tlo, stijene i voda — isto ono što staza otkriva korak po korak.</p>"
+    },
+    {
+      id: "11", x: 96, y: 406, label: "Piknik livada", major: true,
+      tag: "Poučna točka 11 · piknik zona",
+      title: "Piknik livada i karta staze",
+      text: "<p>Piknik zona uz glavni ulaz. Ovdje su stolovi, klupe i koševi za smeće te reljefno-taktilna topografska karta „Tajne moslavačke šume“ na kojoj se vide trasa staze i raspored poučnih točaka.</p><p>To je dobro mjesto za predah prije ili nakon obilaska, ali staza službeno počinje na glavnom ulazu (točka 1), nekoliko koraka istočno.</p>"
     }
   ];
 
@@ -119,5 +119,5 @@
     });
   }
 
-  select("11");
+  select("1");
 })();
