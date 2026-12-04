@@ -1,6 +1,6 @@
 # Moslavina — edukativni portal Moslavačke gore
 
-Statični edukativni portal o Moslavačkoj gori: geologiji, biljkama i životinjama, pavlinskom samostanu Bela crkva i poučnoj stazi **Crkveni jarak**. Uz sadržaj dolaze četiri kviza i križaljka, a struktura je pripremljena za dodavanje novih igara.
+Statični edukativni portal o Moslavačkoj gori: geologiji, biljkama i životinjama, pavlinskom samostanu Bela crkva i poučnim stazama **Crkveni jarak** i **Turski stol**. Uz sadržaj dolaze četiri kviza i križaljka, a struktura je pripremljena za dodavanje novih igara.
 
 **Živa verzija:** https://borna12.github.io/moslavina/
 
@@ -14,7 +14,9 @@ Statični edukativni portal o Moslavačkoj gori: geologiji, biljkama i životinj
 | `gora.html` | Geologija: Savska zona, granitni pluton, presjek gore, stijene i minerali, geolokaliteti, nafta, klizišta i potresi |
 | `zivi-svijet.html` | Šuma u tri kata, 242 biljne i 155 životinjskih vrsta, zaštićene vrste |
 | `povijest.html` | Pavlinski samostan Blažene Djevice Marije (Bela crkva), utvrde, Gradina Mariš, vremenska crta |
+| `staze.html` | Pregled poučnih staza: Crkveni jarak i Turski stol, usporedba i praktične napomene |
 | `staza.html` | Interaktivna shema staze Crkveni jarak, 12 stajališta, ulazi, pravila i praktične informacije |
+| `staza-turski-stol.html` | Interaktivna shema staze Turski stol, 11 poučnih točaka, gradina, ulazi i oprema |
 | `igre.html` | Središte igara i praćenje napretka |
 | `igre/kviz.html` | Kvizovi: stijene, biljke, životinje i zanimljivosti (da/ne) |
 | `krizaljka.html` | Križaljka sa 16 pojmova iz geologije, šume i povijesti |
@@ -47,7 +49,8 @@ assets/
   js/site.js           — navigacija, podnožje, animacije, napredak
   js/quiz.js           — engine kviza
   js/crossword.js      — engine križaljke
-  js/trail.js          — interaktivna karta staze
+  js/trail.js          — interaktivna karta staze Crkveni jarak
+  js/trail-turski.js   — interaktivna karta staze Turski stol
   js/data/kvizovi.js   — pitanja i objašnjenja
   js/data/krizaljka.js — mreža i pojmovi križaljke
   img/                 — ilustracije iz infopanela, SVG grafike, OG naslovnica
@@ -101,6 +104,7 @@ Stranica će biti dostupna na `https://borna12.github.io/moslavina/`.
 
 - Polazišni tekst: Nataša Mravunac, „Moslavina — iz geološke perspektive“, *Zbornik Moslavine XIX*.
 - Terenski materijali: infopaneli, karte i natpisi poučne staze Crkveni jarak (Grad Kutina, Turistička zajednica Grada Kutine).
+- Projektna dokumentacija: izvedbeni projekt uređenja poučne staze „Turski stol“ (KUT-18, Grad Kutina, 2019–2020); korišteni su podaci o trasi, opremi i poučnim točkama.
 - Znanstveni radovi: Hrčak (poveznice u `izvori.html` i `izvori/README.md`).
 - Enciklopedijske natuknice: Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža.
 

@@ -5,7 +5,7 @@
     { id: "gora", href: "gora.html", label: "Gora" },
     { id: "zivi-svijet", href: "zivi-svijet.html", label: "Živi svijet" },
     { id: "povijest", href: "povijest.html", label: "Povijest" },
-    { id: "staza", href: "staza.html", label: "Staza" },
+    { id: "staze", href: "staze.html", label: "Poučne staze" },
     { id: "igre", href: "igre.html", label: "Igre" },
     { id: "izvori", href: "izvori.html", label: "Izvori" }
   ];
@@ -37,9 +37,9 @@
       '<div class="footer-grid">' +
       '<div class="footer-brand">' +
       '<span class="brand__name" style="font-family:var(--serif);font-size:1.25rem">Moslavina</span>' +
-      '<p>Edukativni portal o Moslavačkoj gori: geologiji, šumi i njezinim stanovnicima, pavlinskom samostanu i poučnoj stazi Crkveni jarak. Uči, istražuj i igraj se.</p>' +
+      '<p>Edukativni portal o Moslavačkoj gori: geologiji, šumi i njezinim stanovnicima, pavlinskom samostanu i poučnim stazama Crkveni jarak i Turski stol. Uči, istražuj i igraj se.</p>' +
       "</div>" +
-      '<div><h4>Istraži</h4><a href="' + ROOT + 'gora.html">Gora između ploča</a><a href="' + ROOT + 'zivi-svijet.html">Živi svijet</a><a href="' + ROOT + 'povijest.html">Povijest</a><a href="' + ROOT + 'staza.html">Staza Crkveni jarak</a></div>' +
+      '<div><h4>Istraži</h4><a href="' + ROOT + 'gora.html">Gora između ploča</a><a href="' + ROOT + 'zivi-svijet.html">Živi svijet</a><a href="' + ROOT + 'povijest.html">Povijest</a><a href="' + ROOT + 'staze.html">Poučne staze</a></div>' +
       '<div><h4>Igraj se</h4><a href="' + ROOT + 'igre.html">Sve igre</a><a href="' + ROOT + 'igre/kviz.html?k=stijene">Kviz: stijene</a><a href="' + ROOT + 'igre/kviz.html?k=biljke">Kviz: biljke</a><a href="' + ROOT + 'krizaljka.html">Križaljka</a><a href="' + ROOT + 'izvori.html">Izvori i literatura</a></div>' +
       "</div>" +
       '<div class="footer-bottom"><span>© <span id="year"></span> Edukativni portal Moslavina</span>' +

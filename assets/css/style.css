@@ -301,6 +301,12 @@ button { font: inherit; }
   cursor: pointer; font-size: .82rem; color: var(--ink);
 }
 .stop-list button.is-active { background: var(--forest); color: var(--paper); border-color: var(--forest); }
+.stop-list--dense { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 5px; }
+.stop-list--dense li { margin: 0; }
+.stop-list--dense button { width: 100%; height: auto; aspect-ratio: 1; font-size: .72rem; }
+@media (max-width: 520px) {
+  .stop-list--dense { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
 @media (max-width: 900px) { .stop-info { position: static; } }
 
 /* ============ games hub ============ */
