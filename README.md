@@ -53,7 +53,7 @@ assets/
   js/trail-turski.js   — interaktivna karta staze Turski stol
   js/data/kvizovi.js   — pitanja i objašnjenja
   js/data/krizaljka.js — mreža i pojmovi križaljke
-  img/                 — ilustracije iz infopanela, SVG grafike, OG naslovnica
+  img/                 — ilustracije iz infopanela, karta staze, SVG grafike, OG naslovnica
 izvori/                — znanstveni radovi s Hrčka i tekstovi enciklopedije
 _skripte/              — pomoćni alati za izradu sadržaja (nisu dio stranice)
 .github/workflows/     — automatska objava na GitHub Pages
@@ -89,6 +89,8 @@ Bodovi se spremaju u `localStorage` pod ključem `moslavina.progress.v1`, zasebn
 Igre su obične stranice s vlastitim JS-om. Novu igru dodaj kao `moja-igra.html` (ili mapu u `igre/`), uključi `assets/js/site.js` radi navigacije i podnožja, a karticu dodaj na `igre.html`. Ako igra ima rezultat, koristi `window.Moslavina.recordScore("moja-igra", bodovi, ukupno)`.
 
 Križaljka se generira skriptom `_skripte/crossword.py` iz popisa pojmova; rezultat se zapisuje u `assets/js/data/krizaljka.js`. Skripta provjerava da se svi pojmovi sijeku bez nehotičnih susjednih riječi.
+
+Karta staze Crkveni jarak izrađena je iz službenog PDF-a skriptom `_skripte/karta_crkveni_jarak.py`; ona ispisuje i postotne koordinate hotspotova koje se upisuju u `assets/js/trail.js`.
 
 ## Objava na GitHub Pages
 

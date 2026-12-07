@@ -28,3 +28,7 @@ Ova mapa sadrži izvorne materijale korištene za edukativni portal Moslavina.
 - `Crkveni jarak_citati_klupe s naslonom.pdf`, `Crkveni jarak_citati_stolovi.pdf`, `Crkveni jarak_putokazi.pdf`, `Crkveni jarak_oznake vrha.pdf`
 
 Napomena: ilustracije u portalu izrađene su iz infopanela staze u edukativne svrhe. Prije javne objave potrebno je provjeriti uvjete korištenja s izdavačem (Grad Kutina / Turistička zajednica Grada Kutine).
+
+## Karta staze
+
+`assets/img/karta-crkveni-jarak.jpg` izrađena je iz PDF-a `Crkveni jarak_karta staze_za 3 ulaza.pdf` (Grad Kutina / Turistička zajednica Grada Kutine) za potrebe interaktivne karte na portalu. Podloga je tonirana u boju portala, a sadržaj karte nije mijenjan. Prije komercijalne upotrebe provjeri uvjete korištenja s izdavateljem.
