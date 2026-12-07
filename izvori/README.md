@@ -32,3 +32,5 @@ Napomena: ilustracije u portalu izrađene su iz infopanela staze u edukativne sv
 ## Karta staze
 
 `assets/img/karta-crkveni-jarak.jpg` izrađena je iz PDF-a `Crkveni jarak_karta staze_za 3 ulaza.pdf` (Grad Kutina / Turistička zajednica Grada Kutine) za potrebe interaktivne karte na portalu. Podloga je tonirana u boju portala, a sadržaj karte nije mijenjan. Prije komercijalne upotrebe provjeri uvjete korištenja s izdavateljem.
+
+`assets/img/karta-turski-stol.jpg` izrađena je iz nacrta „Plan pozicije poučnih točaka s perivojnom opremom“ u izvedbenom projektu uređenja poučne staze „Turski stol“ (KUT-18, Grad Kutina). Izrezan je dio s trasom i poučnim točkama; sadržaj karte nije mijenjan. Prije komercijalne upotrebe provjeri uvjete korištenja s izdavateljem.

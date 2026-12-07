@@ -53,7 +53,7 @@ assets/
   js/trail-turski.js   — interaktivna karta staze Turski stol
   js/data/kvizovi.js   — pitanja i objašnjenja
   js/data/krizaljka.js — mreža i pojmovi križaljke
-  img/                 — ilustracije iz infopanela, karta staze, SVG grafike, OG naslovnica
+  img/                 — ilustracije iz infopanela, karte staza, SVG grafike, OG naslovnica
 izvori/                — znanstveni radovi s Hrčka i tekstovi enciklopedije
 _skripte/              — pomoćni alati za izradu sadržaja (nisu dio stranice)
 .github/workflows/     — automatska objava na GitHub Pages

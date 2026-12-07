@@ -293,10 +293,10 @@ button { font: inherit; }
 .trail-layout > * { min-width: 0; }
 .map-scroll { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; max-width: 100%; width: 100%; }
 .map-stage { position: relative; line-height: 0; }
-.map-image { width: 100%; height: auto; display: block; filter: saturate(.72) contrast(1.02); }
-.map-hotspots { position: absolute; inset: 0; }
+.map-image { width: 100%; height: auto; display: block; pointer-events: none; filter: saturate(.72) contrast(1.02); }
+.map-hotspots { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .map-hotspot {
-  position: absolute; transform: translate(-50%, -50%);
+  position: absolute; transform: translate(-50%, -50%); z-index: 3; pointer-events: auto;
   width: clamp(22px, 1.9vw, 26px); height: clamp(22px, 1.9vw, 26px);
   border-radius: 50%; border: 2px solid var(--clay);
   background: var(--card); color: var(--ink);
@@ -306,6 +306,7 @@ button { font: inherit; }
   transition: transform .15s ease, background .15s ease, border-color .15s ease;
 }
 .map-hotspot--extra { background: var(--amber-2); border-color: var(--moss); font-size: clamp(9px, 0.9vw, 11px); }
+.map-hotspots--dense .map-hotspot { width: clamp(18px, 1.45vw, 21px); height: clamp(18px, 1.45vw, 21px); font-size: clamp(9px, 0.8vw, 10px); }
 .map-hotspot::before { content: ""; position: absolute; inset: -6px; border-radius: 50%; }
 .map-hotspot:hover, .map-hotspot:focus-visible { background: var(--amber); border-color: var(--ink); transform: translate(-50%, -50%) scale(1.18); z-index: 4; }
 .map-hotspot.is-active { background: var(--amber); border-color: var(--ink); transform: translate(-50%, -50%) scale(1.18); z-index: 4; }
@@ -317,9 +318,6 @@ button { font: inherit; }
   .map-card--photo::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 24px; background: linear-gradient(90deg, transparent, rgba(18, 38, 30, .14)); pointer-events: none; border-radius: 0 var(--radius) var(--radius) 0; }
 }
 .map-tools { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
-.stop-dot { cursor: pointer; }
-.stop-dot circle { transition: r .15s ease, fill .15s ease; }
-.stop-dot:hover circle, .stop-dot.is-active circle { fill: var(--amber); }
 .stop-info { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; position: sticky; top: 96px; }
 .stop-info__num { font-family: var(--serif); font-size: 2.4rem; color: var(--clay); line-height: 1; }
 .stop-info h3 { font-size: 1.5rem; margin: .2rem 0 .6rem; }
