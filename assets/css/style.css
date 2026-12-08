@@ -20,7 +20,7 @@
   --shadow: 0 18px 50px -28px rgba(18, 38, 30, 0.45);
   --wrap: 1160px;
   --radius: 20px;
-  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
   --serif-italic: "Source Serif 4", "Iowan Old Style", Georgia, serif;
   --sans: "Inter", "Segoe UI", system-ui, sans-serif;
 }
