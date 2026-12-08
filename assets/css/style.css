@@ -185,6 +185,20 @@ button { font: inherit; }
 .split--wide-left { grid-template-columns: 1.3fr .7fr; }
 @media (max-width: 860px) { .split, .split--wide-left { grid-template-columns: 1fr; } }
 
+.trail-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px); }
+.trail-duo__item { display: flex; flex-direction: column; min-width: 0; }
+.trail-duo__item h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+.trail-duo__item .lead { font-size: 1rem; line-height: 1.6; margin: .9rem 0 0; }
+.trail-duo__item .figure { margin-top: auto; padding-top: 28px; }
+.trail-duo__figure { height: 340px; display: grid; place-items: center; }
+.trail-duo__figure img { width: auto; }
+@media (max-width: 900px) {
+  .trail-duo { grid-template-columns: 1fr; gap: 0; }
+  .trail-duo__item + .trail-duo__item { border-top: 1px solid rgba(255,255,255,.14); margin-top: 56px; padding-top: 56px; }
+  .trail-duo__item .figure { margin-top: 24px; padding-top: 0; }
+  .trail-duo__figure { height: 280px; }
+}
+
 .card {
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: clamp(20px, 3vw, 30px); box-shadow: var(--shadow);
