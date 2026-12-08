@@ -21,6 +21,7 @@
   --wrap: 1160px;
   --radius: 20px;
   --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --serif-italic: "Source Serif 4", "Iowan Old Style", Georgia, serif;
   --sans: "Inter", "Segoe UI", system-ui, sans-serif;
 }
 
@@ -50,6 +51,7 @@ img, svg { max-width: 100%; display: block; height: auto; }
 a { color: inherit; text-decoration-color: var(--sage); text-underline-offset: 3px; }
 a:hover { text-decoration-color: currentColor; }
 h1, h2, h3, h4 { font-family: var(--serif); font-weight: 550; line-height: 1.04; letter-spacing: -0.02em; margin: 0; }
+h1 em, h2 em, h3 em, h4 em { font-family: var(--serif-italic); font-style: italic; }
 p { margin: 0 0 1em; }
 ul, ol { margin: 0 0 1em; padding-left: 1.2em; }
 li { margin-bottom: .35em; }

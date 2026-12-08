@@ -118,4 +118,4 @@ Brojke o bioraznolikosti (242 biljne vrste, 55 zaštićenih, 155 životinjskih v
 
 ## Tehnologije
 
-Čisti HTML, CSS i JavaScript. Nema okvira, ovisnosti ni build alata. Fontovi su lokalni (Fraunces i Inter). Radi u suvremenim preglednicima, na računalu i na mobitelu.
+Čisti HTML, CSS i JavaScript. Nema okvira, ovisnosti ni build alata. Fontovi su lokalni (Fraunces, Source Serif 4 za kurziv naslova i Inter). Radi u suvremenim preglednicima, na računalu i na mobitelu.
