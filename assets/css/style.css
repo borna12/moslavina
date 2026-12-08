@@ -153,6 +153,7 @@ button { font: inherit; }
 .btn--ghost:hover { background: rgba(18, 38, 30, .06); }
 .btn--light { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 .btn--light:hover { background: var(--mint); }
+.section--dark .btn--light, .section--dark .btn--light:hover { color: var(--ink); }
 .btn--amber { background: var(--amber); border-color: var(--amber); color: #2a1c05; }
 .btn--small { padding: 8px 16px; font-size: .84rem; }
 .btn[disabled] { opacity: .45; cursor: not-allowed; transform: none; }
