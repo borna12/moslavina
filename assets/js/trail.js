@@ -12,13 +12,13 @@
       id: "2", left: 38.50, top: 75.80, label: "Granit",
       tag: "Poučna točka 2",
       title: "Moslavački granit",
-      text: "<p>Granit je kisela, intruzivna magmatska stijena. Grade ga kvarc, kiseli plagioklas, mikroklin i biotit, a javljaju se i andaluzit te silimanit.</p><p>Moslavački pluton je klinasta ploča debela 4–5 km koja tone prema jugozapadu. Nastao je skrućivanjem magme u dubljim dijelovima kore prije oko 83 milijuna godina.</p>"
+      text: "<p>Granit je kisela, intruzivna magmatska stijena. Grade ga kvarc, kiseli plagioklas, mikroklin i biotit, a javljaju se i andaluzit te silimanit.</p><p>Moslavački pluton je klinasta ploča debela 4 do 5 km koja tone prema jugozapadu. Nastao je skrućivanjem magme u dubljim dijelovima kore prije oko 83 milijuna godina.</p>"
     },
     {
       id: "3", left: 44.64, top: 68.02, label: "Strukture",
       tag: "Poučna točka 3",
       title: "Strukture Zemljine kore",
-      text: "<p>Stijene se pod naprezanjem ponašaju elastično, krto ili plastično. Krtim lomom nastaju pukotine i rasjedi, a plastičnom deformacijom bore i folijacije.</p><p>Moslavački kraj čini pet tektonskih jedinica, a najznačajnije strukture su Moslavačka gora i Savska potolina. Najmlađi rasjedi pružaju se sjever–jug.</p>"
+      text: "<p>Stijene se pod naprezanjem ponašaju elastično, krto ili plastično. Krtim lomom nastaju pukotine i rasjedi, a plastičnom deformacijom bore i folijacije.</p><p>Moslavački kraj čini pet tektonskih jedinica, a najznačajnije strukture su Moslavačka gora i Savska potolina. Najmlađi rasjedi pružaju se sjever-jug.</p>"
     },
     {
       id: "4", left: 53.40, top: 62.90, label: "Samostan",
@@ -30,13 +30,13 @@
       id: "5", left: 59.13, top: 52.72, label: "Grmlje",
       tag: "Poučna točka 5",
       title: "Sloj grmlja u šumi",
-      text: "<p>U sloju grmlja rastu lijeska, brekinja, drijen, kupina te zaštićene božikovina i veprina. Veprina ima filokladije — proširene stabljike koje izgledaju kao listovi.</p><p>Ovdje obitavaju kuna bjelica, jelenak, srna, divlja svinja, jazavac i mnogi glodavci. Kuna se vješto penje po drveću i voli zalaziti u naselja.</p>"
+      text: "<p>U sloju grmlja rastu lijeska, brekinja, drijen, kupina te zaštićene božikovina i veprina. Veprina ima filokladije, proširene stabljike koje izgledaju kao listovi.</p><p>Ovdje obitavaju kuna bjelica, jelenak, srna, divlja svinja, jazavac i mnogi glodavci. Kuna se vješto penje po drveću i voli zalaziti u naselja.</p>"
     },
     {
       id: "6", left: 60.24, top: 39.63, label: "Drveće",
       tag: "Poučna točka 6",
       title: "Sloj drveća u šumi",
-      text: "<p>Krošnje grade bukva, grab, pitomi kesten, hrast kitnjak, hrast lužnjak i bagrem. Bukva ima glatku sivu koru, a grab ispucaniju i oštro nazubljen list.</p><p>Odrasla stabla hrane i sklanjaju ptice pjevice, djetliće, šojke i grabljivice. Crna žuna gnijezdi se u dupljama starih hrastova.</p><p>Na sjevernoj, vlažnijoj strani debla raste više mahovine — zato je nazivaju prirodnim kompasom. U ovom dijelu šume vrijedi zastati i osluškivati: crna roda i crna žuna rijetke su, strogo zaštićene ptice starih šuma.</p>"
+      text: "<p>Krošnje grade bukva, grab, pitomi kesten, hrast kitnjak, hrast lužnjak i bagrem. Bukva ima glatku sivu koru, a grab ispucaniju i oštro nazubljen list.</p><p>Odrasla stabla hrane i sklanjaju ptice pjevice, djetliće, šojke i grabljivice. Crna žuna gnijezdi se u dupljama starih hrastova.</p><p>Na sjevernoj, vlažnijoj strani debla raste više mahovine, zato je nazivaju prirodnim kompasom. U ovom dijelu šume vrijedi zastati i osluškivati: crna roda i crna žuna rijetke su, strogo zaštićene ptice starih šuma.</p>"
     },
     {
       id: "7", left: 59.13, top: 25.27, label: "Geodinamika",
@@ -66,7 +66,7 @@
       short: "Z", id: "zakloniste", left: 40.40, top: 70.50, label: "Zaklonište", extra: true,
       tag: "Zaklonište",
       title: "Zaklonište uz stazu",
-      text: "<p>Označeno zaklonište uz stazu — dobro mjesto za kratki predah po kiši ili vjetru. Opremu i smeće odnesi sa sobom.</p>"
+      text: "<p>Označeno zaklonište uz stazu, dobro mjesto za kratki predah po kiši ili vjetru. Opremu i smeće odnesi sa sobom.</p>"
     }
   ];
 

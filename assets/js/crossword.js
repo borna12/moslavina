@@ -234,7 +234,7 @@
       ["Č", "Ć", "Ž", "Š", "Đ"].map(function (l) { return '<button type="button" data-letter="' + l + '">' + l + "</button>"; }).join("") +
       "</div>" +
       '<p class="cross-status" id="cross-status" aria-live="polite">Odaberi polje i upiši slovo. Klikni na pojam za početak.</p>' +
-      '<p class="small muted">Mala pomoć: slova Č, Ć, Ž, Š i Đ možeš upisati i kao C, C, Z, S i D — provjera ih prepoznaje.</p>' +
+      '<p class="small muted">Mala pomoć: slova Č, Ć, Ž, Š i Đ možeš upisati i kao C, C, Z, S i D. Provjera ih prepoznaje.</p>' +
       "</div>" +
       '<div class="card card--flat">' +
       '<div class="clue-cols">' +
@@ -303,7 +303,7 @@
     if (wrongCells === 0 && filled === total) {
       win();
     } else if (wrongCells === 0) {
-      setStatus("Sve upisano je točno — nastavi s preostalim poljima (" + (total - filled) + ").");
+      setStatus("Sve upisano je točno. Nastavi s preostalim poljima (" + (total - filled) + ").");
     } else {
       setStatus("Ima " + wrongCells + " netočnih slova. Crvena polja treba ispraviti.");
     }
@@ -348,7 +348,7 @@
   function win(silent) {
     if (solved) return;
     solved = true;
-    setStatus("Riješeno! Bravo — sva slova su na svom mjestu. 🎉");
+    setStatus("Riješeno! Bravo, sva slova su na svom mjestu. 🎉");
     if (window.Moslavina) window.Moslavina.recordScore("krizaljka", 1, 1);
     if (!silent) {
       var el = document.getElementById("cross-status");

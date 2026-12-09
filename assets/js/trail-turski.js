@@ -12,13 +12,13 @@
       id: "2", left: 29.37, top: 53.7, label: "Turski stol",
       tag: "Poučna točka 2 · arheologija",
       title: "Gradište Turski stol",
-      text: "<p>Staza prolazi rubom zaštićenog arheološkog nalazišta. Gradište je visinska utvrda u tlocrtu osmice, s dva kružna uzvišenja opasana opkopima i dvostrukim zemljanim bedemom.</p><p>Veći humak ima promjer oko 60 m, a manji je ovalni, 10 × 7 m. Nalazište je zaštićeno kulturno dobro i na njemu se ne izvode radovi — panel stoji u rubnoj zoni.</p>"
+      text: "<p>Staza prolazi rubom zaštićenog arheološkog nalazišta. Gradište je visinska utvrda u tlocrtu osmice, s dva kružna uzvišenja opasana opkopima i dvostrukim zemljanim bedemom.</p><p>Veći humak ima promjer oko 60 m, a manji je ovalni, 10 × 7 m. Nalazište je zaštićeno kulturno dobro i na njemu se ne izvode radovi. Panel stoji u rubnoj zoni.</p>"
     },
     {
       id: "3", left: 47.59, top: 50.34, label: "Panonski bazen",
       tag: "Poučna točka 3 · geologija",
       title: "Panonski bazen",
-      text: "<p>Panel objašnjava krajolik prije otprilike pet milijuna godina, kada je ovdje bio Panonski bazen. Staza leži na jugoistočnim obroncima Moslavačke gore, na neogenskim i kvartarnim stijenama.</p><p>Sam masiv gore, sjeverozapadno od staze, izdanak je kristalne podloge bazena — magmatskih i metamorfnih stijena.</p>"
+      text: "<p>Panel objašnjava krajolik prije otprilike pet milijuna godina, kada je ovdje bio Panonski bazen. Staza leži na jugoistočnim obroncima Moslavačke gore, na neogenskim i kvartarnim stijenama.</p><p>Sam masiv gore, sjeverozapadno od staze, izdanak je kristalne podloge bazena, koju čine magmatske i metamorfne stijene.</p>"
     },
     {
       id: "4", left: 67.23, top: 55.68, label: "Visibaba",
@@ -42,25 +42,25 @@
       id: "7", left: 65.13, top: 17.09, label: "Park-šuma",
       tag: "Poučna točka 7 · zaštita",
       title: "Park-šuma",
-      text: "<p>Panel predstavlja park-šumu Ciglenica–Šanci, zaštićeni krajolik oko Kutine. Park-šuma nije samo šuma za proizvodnju drva — ona je prostor rekreacije, zaštite tla i vode te stanište mnogih vrsta.</p><p>Upravo zato staza prolazi postojećim putem i prilagođava se stablima, umjesto da ih uklanja.</p>"
+      text: "<p>Panel predstavlja park-šumu Ciglenica-Šanci, zaštićeni krajolik oko Kutine. Park-šuma nije samo šuma za proizvodnju drva. To je prostor rekreacije, zaštite tla i vode te stanište mnogih vrsta.</p><p>Upravo zato staza prolazi postojećim putem i prilagođava se stablima, umjesto da ih uklanja.</p>"
     },
     {
       id: "8", left: 46.02, top: 12.51, label: "Crno zlato",
       tag: "Poučna točka 8 · gospodarstvo",
       title: "Crno zlato",
-      text: "<p>„Crno zlato“ je nafta — jedno od najprepoznatljivijih gospodarskih obilježja kutinskog kraja. Panel povezuje geologiju Panonskog bazena s nalazištima i poviješću crpljenja.</p><p>Nafta se u ovom dijelu Hrvatske veže uz duboke sedimentne slojeve, pa priča o stijenama postaje i priča o ljudima koji su ovdje radili.</p>"
+      text: "<p>„Crno zlato“ je nafta, jedno od najprepoznatljivijih gospodarskih obilježja kutinskog kraja. Panel povezuje geologiju Panonskog bazena s nalazištima i poviješću crpljenja.</p><p>Nafta se u ovom dijelu Hrvatske veže uz duboke sedimentne slojeve, pa priča o stijenama postaje i priča o ljudima koji su ovdje radili.</p>"
     },
     {
       id: "9", left: 23.52, top: 26.55, label: "Voda", major: true,
       tag: "Poučna točka 9 · križanje",
       title: "Voda",
-      text: "<p>Križanje više smjerova staza i glavna veza poučne staze s parcelom bazena. Panel je posvećen vodi — potocima, kiši i vlazi koja oblikuje šumsko tlo i drži život u njemu.</p><p>Voda u šumi ne teče samo po površini: dio se zadržava u tlu i lišću, a dio hrani izvore i potoke u podnožju gore.</p>"
+      text: "<p>Križanje više smjerova staza i glavna veza poučne staze s parcelom bazena. Panel je posvećen vodi: potocima, kiši i vlazi koja oblikuje šumsko tlo i drži život u njemu.</p><p>Voda u šumi ne teče samo po površini: dio se zadržava u tlu i lišću, a dio hrani izvore i potoke u podnožju gore.</p>"
     },
     {
       id: "10", left: 37.32, top: 34.32, label: "Moslavačka gora",
       tag: "Poučna točka 10 · pogled",
       title: "Moslavačka gora",
-      text: "<p>Završni panel vraća pogled na Moslavačku goru, čiji su jugoistočni obronci dom ove staze. Gora je izdanak kristalne podloge Panonskog bazena, a oko nje su sedimenti i ravnice.</p><p>S ovog dijela staze krajolik se čita u slojevima: šuma, tlo, stijene i voda — isto ono što staza otkriva korak po korak.</p>"
+      text: "<p>Završni panel vraća pogled na Moslavačku goru, čiji su jugoistočni obronci dom ove staze. Gora je izdanak kristalne podloge Panonskog bazena, a oko nje su sedimenti i ravnice.</p><p>S ovog dijela staze krajolik se čita u slojevima: šuma, tlo, stijene i voda. Upravo to staza otkriva korak po korak.</p>"
     },
     {
       id: "11", left: 12.17, top: 52.94, label: "Piknik livada", major: true,

@@ -49,7 +49,7 @@
       '<span class="tag tag--amber">bez vremenskog ograničenja</span>' +
       "</div>" +
       '<button class="btn" id="quiz-start">Počni kviz <span aria-hidden="true">→</span></button>' +
-      '<p class="quiz-hint" style="margin-top:16px">Savjet: pitanja možeš prolaziti i tipkovnicom — brojevi 1–4 odabiru odgovor, Enter vodi dalje.</p>' +
+      '<p class="quiz-hint" style="margin-top:16px">Savjet: pitanja možeš prolaziti i tipkovnicom. Brojevi 1 do 4 odabiru odgovor, a Enter vodi dalje.</p>' +
       "</div>";
     document.getElementById("quiz-start").addEventListener("click", function () {
       index = 0; score = 0; answered = []; wrong = [];
@@ -109,7 +109,7 @@
     fb.classList.add("is-visible");
     fb.innerHTML = "<strong>" + (correct ? "Točno!" : "Netočno.") + "</strong>" + q.e;
     document.getElementById("quiz-next").disabled = false;
-    document.getElementById("quiz-hint").textContent = "Objašnjenje je iznad — nastavi kad želiš.";
+    document.getElementById("quiz-hint").textContent = "Objašnjenje je iznad. Nastavi kad želiš.";
     document.getElementById("quiz-next").focus();
   }
 
@@ -173,7 +173,7 @@
       '<p class="result__msg">' + (pct >= 90 ? "Bravo! Ti bi mogao voditi terensku nastavu po Moslavačkoj gori." :
         pct >= 70 ? "Vrlo dobro! Vrati se na objašnjenja i osvoji sve bodove." :
         pct >= 50 ? "Dobar početak. Prođi stranice o gori i okušaj se ponovno." :
-        "Ne brini — gora ima mnogo slojeva. Pročitaj osnove i pokušaj još jednom.") + "</p>" +
+        "Ne brini, gora ima mnogo slojeva. Pročitaj osnove i pokušaj još jednom.") + "</p>" +
       '<div class="hero__actions" style="justify-content:center">' +
       '<button class="btn" id="quiz-again">Igraj ponovno</button>' +
       '<a class="btn btn--ghost" href="../igre.html">Sve igre</a>' +

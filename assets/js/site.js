@@ -23,7 +23,7 @@
       return '<a href="' + ROOT + p.href + '"' + cur + '>' + p.label + "</a>";
     }).join("");
     return '<div class="wrap header-inner">' +
-      '<a class="brand" href="' + ROOT + 'index.html" aria-label="Moslavina — edukativni portal, početna">' +
+      '<a class="brand" href="' + ROOT + 'index.html" aria-label="Moslavina - edukativni portal, početna">' +
       LOGO +
       '<span class="brand__text"><span class="brand__name">Moslavina</span>' +
       '<span class="brand__sub">edukativni portal</span></span></a>' +
