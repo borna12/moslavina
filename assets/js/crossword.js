@@ -230,11 +230,7 @@
       '<button class="btn btn--small btn--ghost" id="cross-solve" type="button">Otkrij sve</button>' +
       '<button class="btn btn--small btn--ghost" id="cross-clear" type="button">Obriši</button>' +
       "</div>" +
-      '<div class="letter-pad" aria-label="Hrvatska slova">' +
-      ["Č", "Ć", "Ž", "Š", "Đ"].map(function (l) { return '<button type="button" data-letter="' + l + '">' + l + "</button>"; }).join("") +
-      "</div>" +
-      '<p class="cross-status" id="cross-status" aria-live="polite">Odaberi polje i upiši slovo. Klikni na pojam za početak.</p>' +
-      '<p class="small muted">Mala pomoć: slova Č, Ć, Ž, Š i Đ možeš upisati i kao C, C, Z, S i D. Provjera ih prepoznaje.</p>' +
+      '<p class="cross-status" id="cross-status" aria-live="polite"></p>' +
       "</div>" +
       '<div class="card card--flat">' +
       '<div class="clue-cols">' +
@@ -253,10 +249,6 @@
         if (!w) return;
         focusCell(w.cells[0][0], w.cells[0][1], dir);
       });
-    });
-
-    document.querySelectorAll(".letter-pad button").forEach(function (btn) {
-      btn.addEventListener("click", function () { typeLetter(btn.dataset.letter); });
     });
 
     document.getElementById("cross-check").addEventListener("click", check);

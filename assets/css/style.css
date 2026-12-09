@@ -438,8 +438,6 @@ button { font: inherit; }
 .clue-list li:hover { color: var(--forest); }
 .clue-list li.is-active { color: var(--clay); font-weight: 600; }
 .clue-num { font-weight: 700; min-width: 1.8em; color: var(--moss); }
-.letter-pad { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-.letter-pad button { border: 1px solid var(--line-strong); background: var(--card); border-radius: 8px; padding: 6px 10px; cursor: pointer; font-weight: 600; }
 .cross-status { font-size: .9rem; color: var(--moss); margin-top: 12px; min-height: 1.5em; }
 
 /* ============ callouts & source ============ */
