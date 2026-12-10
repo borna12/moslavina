@@ -367,7 +367,6 @@ button { font: inherit; }
 .game-card__meta { margin-top: auto; display: flex; align-items: center; gap: 10px; font-size: .8rem; color: var(--moss); }
 .progress-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line-strong); }
 .progress-dot.is-done { background: #3f7a52; }
-.game-card--soon { opacity: .72; border-style: dashed; box-shadow: none; }
 
 /* ============ quiz ============ */
 .quiz-shell { max-width: 780px; margin: 0 auto; }
