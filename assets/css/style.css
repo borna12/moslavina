@@ -53,6 +53,7 @@ a:hover { text-decoration-color: currentColor; }
 h1, h2, h3, h4 { font-family: var(--serif); font-weight: 550; line-height: 1.04; letter-spacing: -0.02em; margin: 0; }
 h1 em, h2 em, h3 em, h4 em { font-family: var(--serif-italic); font-style: italic; }
 p { margin: 0 0 1em; }
+h2 + p, h2 + .lead { margin-top: 1.35rem; }
 ul, ol { margin: 0 0 1em; padding-left: 1.2em; }
 li { margin-bottom: .35em; }
 button { font: inherit; }
