@@ -43,7 +43,7 @@
       '<div><h4>Igraj se</h4><a href="' + ROOT + 'igre.html">Sve igre</a><a href="' + ROOT + 'igre/kviz.html?k=stijene">Kviz: stijene</a><a href="' + ROOT + 'igre/kviz.html?k=biljke">Kviz: biljke</a><a href="' + ROOT + 'krizaljka.html">Križaljka</a><a href="' + ROOT + 'izvori.html">Izvori i literatura</a></div>' +
       "</div>" +
       '<div class="footer-bottom"><span>© <span id="year"></span> Edukativni portal Moslavina</span>' +
-      '<span>Izrađeno za učenje i istraživanje · Regionalni park Moslavačka gora</span></div>' +
+      '<span>Regionalni park Moslavačka gora</span></div>' +
       "</div>";
   }
 
