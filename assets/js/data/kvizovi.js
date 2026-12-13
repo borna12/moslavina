@@ -9,7 +9,7 @@ window.KVIZOVI = {
     pitanja: [
       {
         q: "Koji je najviši vrh Moslavačke gore?",
-        o: ["Vis (437 m)", "Humka (488 m)", "Papuk (953 m)", "Psunj (985 m)"],
+        o: ["Vis", "Humka", "Papuk", "Psunj"],
         a: 1,
         e: "Humka je s 488 m najviši vrh Moslavačke gore. Drugi istaknuti vrh je Vis (437 m), s kojeg se pruža vidik na cijeli kraj."
       },
@@ -17,7 +17,7 @@ window.KVIZOVI = {
         q: "Prije koliko je otprilike nastao moslavački granit?",
         o: ["Prije 830 godina", "Prije 8,3 milijuna godina", "Prije 83 milijuna godina", "Prije 830 milijuna godina"],
         a: 2,
-        e: "Radiometrijska datiranja pokazuju da je granit star oko 83 milijuna godina, što ga smješta u gornju kredu — vrijeme alpske orogeneze."
+        e: "Radiometrijska datiranja pokazuju da je granit star oko 83 milijuna godina, što ga smješta u gornju kredu, u vrijeme alpske orogeneze."
       },
       {
         q: "Koja od navedenih stijena je metamorfna?",
@@ -35,7 +35,7 @@ window.KVIZOVI = {
         q: "Koji mineral je Ljudevit Vukotinović prvi opisao u moslavačkom granitu?",
         o: ["Andaluzit", "Smaragd", "Dijamant", "Zlato"],
         a: 0,
-        e: "Vukotinović je 1852. u moslavačkom granitu opisao andaluzit — tada nepoznat mineral. Time je postavio temelje hrvatske mineralogije i petrologije."
+        e: "Vukotinović je 1852. u moslavačkom granitu opisao andaluzit, tada nepoznat mineral. Time je postavio temelje hrvatske mineralogije i petrologije."
       },
       {
         q: "U kojoj geotektonskoj zoni se nalazi Moslavačka gora?",
@@ -47,7 +47,7 @@ window.KVIZOVI = {
         q: "Što je pluton?",
         o: ["Podzemno jezero", "Tijelo nastalo skrućivanjem magme u dubljim dijelovima kore", "Vrsta fosila", "Pukotina bez pomaka"],
         a: 1,
-        e: "Moslavački granitni pluton je klinasta ploča debela 4–5 km koja tone prema jugozapadu i gradi dvije trećine površine gore."
+        e: "Moslavački granitni pluton je klinasta ploča debela 4 do 5 km koja tone prema jugozapadu i gradi dvije trećine površine gore."
       },
       {
         q: "Od koje je stijene izgrađen portal pavlinskog samostana Blažene Djevice Marije (Bele crkve)?",
@@ -59,7 +59,7 @@ window.KVIZOVI = {
         q: "Što je rasjed?",
         o: ["Pukotina u stijeni bez pomaka", "Pukotina duž koje je došlo do pomaka stijenskih blokova", "Nabor u sedimentima", "Vrsta minerala"],
         a: 1,
-        e: "Rasjed nastaje krutim lomom stijene i pomakom krila. Najizraženija rasjedna zona u Moslavini je rub Savske potoline: Križ – Popovača – Kutina – Lipovljani – Novska."
+        e: "Rasjed nastaje krutim lomom stijene i pomakom krila. Najizraženija rasjedna zona u Moslavini je rub Savske potoline: Križ, Popovača, Kutina, Lipovljani, Novska."
       },
       {
         q: "Koje su najstarije stijene Moslavačke gore?",
@@ -85,7 +85,7 @@ window.KVIZOVI = {
   biljke: {
     naslov: "Biljke moslavačke šume",
     kratko: "Od zimzelena do bukve i paprati",
-    opis: "Zavirimo u tri kata šume — prizemni sloj, grmlje i drveće — i upoznajmo biljke koje ih grade.",
+    opis: "Zavirimo u tri kata šume (prizemni sloj, grmlje i drveće) i upoznajmo biljke koje ih grade.",
     ikona: "leaf",
     boja: "#3f6b52",
     mode: "choice",
@@ -112,7 +112,7 @@ window.KVIZOVI = {
         q: "Kako se paprati razmnožavaju?",
         o: ["Sjemenkama", "Sporama", "Cvjetovima", "Podzemnim gomoljima"],
         a: 1,
-        e: "Paprati nemaju cvijet ni sjeme. Na donjoj strani lista nalaze se spore za razmnožavanje — zato legenda o „cvijetu paprati“ ostaje lijepa priča, a ne botanika."
+        e: "Paprati nemaju cvijet ni sjeme. Na donjoj strani lista nalaze se spore za razmnožavanje. Zato legenda o „cvijetu paprati“ ostaje lijepa priča, a ne botanika."
       },
       {
         q: "Koje drvo ima glatku, tanku i sivu koru?",
@@ -130,7 +130,7 @@ window.KVIZOVI = {
         q: "Koji hrast ima valovit rub lista i vrlo kratku peteljku, a žir na dugoj stapci?",
         o: ["Hrast kitnjak", "Hrast lužnjak", "Hrast crnika", "Hrast medunac"],
         a: 1,
-        e: "Kod lužnjaka je list valovitog ruba i kratke peteljke, a žir na dugoj stapci. Kod kitnjaka je obrnuto — duga peteljka, kratka stapka."
+        e: "Kod lužnjaka je list valovitog ruba i kratke peteljke, a žir na dugoj stapci. Kod kitnjaka je obrnuto: duga peteljka, kratka stapka."
       },
       {
         q: "Što je veprina?",
@@ -142,7 +142,7 @@ window.KVIZOVI = {
         q: "Što nam otkriva mahovina na deblu?",
         o: ["Starost stabla", "Smjer sjevera", "Količinu kisika", "Vrstu tla"],
         a: 1,
-        e: "Mahovina se skriva od sunca i raste na vlažnijoj, hladnijoj strani debla — sjevernoj. Zato je nazivaju prirodnim kompasom."
+        e: "Mahovina se skriva od sunca i raste na vlažnijoj, hladnijoj strani debla, sjevernoj. Zato je nazivaju prirodnim kompasom."
       },
       {
         q: "Kako zimzelen pomaže tlu na strmim obroncima?",
@@ -160,7 +160,7 @@ window.KVIZOVI = {
         q: "Što se, prema predaji, pisalo na tankim pločicama bukovine?",
         o: ["Prvi rukopisi", "Novine", "Zemljovidi", "Glazbene note"],
         a: 0,
-        e: "Prvi rukopisi bili su napisani na tankim pločicama bukovine. Ime bukve povezuje se i s riječju „bukvar“ — knjiga za početnike."
+        e: "Prvi rukopisi bili su napisani na tankim pločicama bukovine. Ime bukve povezuje se i s riječju „bukvar“, knjiga za početnike."
       }
     ]
   },
@@ -168,7 +168,7 @@ window.KVIZOVI = {
   zivotinje: {
     naslov: "Životinje u šumi",
     kratko: "Jelen, kuna, jelenak i ptice duboke šume",
-    opis: "Od kralja šume do najmanjih razlagača — provjeri poznaješ li stanovnike moslavačke šume.",
+    opis: "Od kralja šume do najmanjih razlagača: provjeri poznaješ li stanovnike moslavačke šume.",
     ikona: "paw",
     boja: "#8a5a2b",
     mode: "choice",
@@ -177,7 +177,7 @@ window.KVIZOVI = {
         q: "Koliko je životinjskih vrsta utvrđeno na Moslavačkoj gori?",
         o: ["55", "84", "155", "255"],
         a: 2,
-        e: "Utvrđeno je 155 životinjskih vrsta, od kojih je 84 zaštićeno. Najbogatija skupina je ornitofauna — 64 vrste ptica."
+        e: "Utvrđeno je 155 životinjskih vrsta, od kojih je 84 zaštićeno. Najbogatija skupina je ornitofauna: 64 vrste ptica."
       },
       {
         q: "Koliko je životinjskih vrsta zaštićeno?",
@@ -195,7 +195,7 @@ window.KVIZOVI = {
         q: "Zašto je kuna postala simbol novca?",
         o: ["Zato što je živjela u blagajni", "Kmetovi su plaćali porez kuninim krznom", "Kuna je jela novčanice", "Zato što je bila sveta životinja"],
         a: 1,
-        e: "U srednjem vijeku kmetovi su porez plaćali u kuninim kožama i krznu (marturina), pa je kuna postala simbol novca — i ime hrvatske valute."
+        e: "U srednjem vijeku kmetovi su porez plaćali u kuninim kožama i krznu (marturina), pa je kuna postala simbol novca i ime hrvatske valute."
       },
       {
         q: "Koja ptica čisti šumu od potkornjaka i gnijezdi se u dupljama starih hrastova?",
@@ -251,7 +251,7 @@ window.KVIZOVI = {
   cinjenice: {
     naslov: "Zanimljive činjenice",
     kratko: "Brzi kviz „Da ili ne“ o gori i kraju",
-    opis: "Mnoge priče o Moslavačkoj gori zvuče kao legende — ali su istinite. Procijeni što je točno.",
+    opis: "Mnoge priče o Moslavačkoj gori zvuče kao legende, ali su istinite. Procijeni što je točno.",
     ikona: "spark",
     boja: "#b8862f",
     mode: "truefalse",
@@ -259,7 +259,7 @@ window.KVIZOVI = {
       {
         q: "Moslavačka gora proglašena je drugim regionalnim parkom u Hrvatskoj.",
         a: 0,
-        e: "Točno — 2011. godine, zbog regionalnog značenja za očuvanje krajobrazne, biološke i geološke raznolikosti."
+        e: "Točno. 2011. godine, zbog regionalnog značenja za očuvanje krajobrazne, biološke i geološke raznolikosti."
       },
       {
         q: "Granit iz Gornje Jelenske korišten je za prvo postolje spomenika banu Josipu Jelačiću u Zagrebu.",
@@ -289,7 +289,7 @@ window.KVIZOVI = {
       {
         q: "Paprat ima sitne cvjetove koji se rijetko vide.",
         a: 1,
-        e: "Netočno. Paprati uopće nemaju cvjetove — razmnožavaju se sporama. Legenda o cvijetu paprati je lijepa priča, ali nije botanička činjenica."
+        e: "Netočno. Paprati uopće nemaju cvjetove. Razmnožavaju se sporama. Legenda o cvijetu paprati je lijepa priča, ali nije botanička činjenica."
       },
       {
         q: "U potocima Moslavačke gore pronađeni su zlato i cirkon.",
